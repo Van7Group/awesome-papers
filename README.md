@@ -2,9 +2,9 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
-A curated, non-exhaustive directory of research sources: labs and publication pages, papers and preprints, venues, paper-discovery tools, datasets, benchmarks, market intelligence, and domain-specific data across AI and many other fields. Portals mix peer-reviewed papers with preprints, reports, datasets, and research posts; publication venues and discipline-specific resources are listed separately.
+A directory of research sources: labs, papers and preprints, venues, discovery tools, datasets, benchmarks, market reports and domain data. Portals can mix peer-reviewed papers with preprints and reports.
 
-The list runs from the AI and computer-science research landscape, through market and industry intelligence, to domain data in science, health, social science, law, and engineering. Each entry is a single line, alphabetized within its section, and described by what it actually provides.
+Each entry is one line, in alphabetical order within its section.
 
 ## Contents
 
